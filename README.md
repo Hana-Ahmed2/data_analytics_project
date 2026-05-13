@@ -98,15 +98,8 @@ Main application entry point with navigation
 ## 👨‍💻 Author
 
 Hana Ahmed
+Jumana Ahmed 
+Amr Safwat
 
-## 📄 License
 
-This project is open source and available under the MIT License.
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to submit issues and pull requests.
-
----
-
-**Note**: This project is for educational and demonstration purposes. Always consult healthcare professionals for medical advice.
